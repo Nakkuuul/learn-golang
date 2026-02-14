@@ -21,4 +21,14 @@ func main() {
 	// in small slice the capacity will double
 	// in large slice the growth rate is reduced and increased by the factor of 1.25x plus some extra bytes
 
+	//...
+	// spreads: to append two different slices
+
+	firstName := []string{"Nakul"}
+	lastName := []string{"Thakur"}
+
+	firstName = append(firstName, lastName...)
+
+	fmt.Println(firstName)
+
 }
